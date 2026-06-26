@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TIMBER | Дома из бруса</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header id="main-header">
+      <a
+        href="index.html"
+        class="logo"
+        onclick="
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return false;
+        "
+      >
+        TIMBER<span>PRO</span>
+      </a>
+      <nav class="desktop-nav">
+        <a href="banya.html">Бани</a>
+        <a href="karkas.html">Каркасные дома</a>
+        <a href="dom.html">Дома из бруса</a>
+        <a href="besedka.html">Беседки</a>
+      </nav>
+      <div class="burger" onclick="openNav(true)">
+        <span></span><span></span>
+      </div>
+    </header>
+
+    <div id="nav-view">
+      <div class="nav-close" onclick="openNav(false)">&times;</div>
+      <ul class="nav-links">
+        <li style="transition-delay: 0.1s">
+          <a href="banya.html" onclick="openNav(false)">Бани</a>
+        </li>
+        <li style="transition-delay: 0.2s">
+          <a href="karkas.html" onclick="openNav(false)">Каркасные дома</a>
+        </li>
+        <li style="transition-delay: 0.3s">
+          <a href="dom.html" onclick="openNav(false)">Дома из бруса</a>
+        </li>
+        <li style="transition-delay: 0.4s">
+          <a href="besedka.html" onclick="openNav(false)">Беседки</a>
+        </li>
+      </ul>
+    </div>
+
+    <section class="hero-category">
+      <div class="hero-content">
+        <h1>Дома из Бруса</h1>
+        <p>Классика вне времени</p>
+      </div>
+    </section>
+
+    <div class="main-container">
+      <div
+        class="media-holder"
+        id="s3"
+        style="max-width: 1000px; margin: 0 auto"
+      >
+        <div class="slider-track">
+          <div class="slide-item">
+            <img src="images/dom/дом из бруса.jpg" alt="Дом из бруса" />
+          </div>
+          <div class="slide-item">
+            <img src="images/dom/дом из бруса1.jpg" alt="Дом из бруса" />
+          </div>
+          <div class="slide-item">
+            <img src="images/dom/дом из бруса2.jpg" alt="Дом из бруса" />
+          </div>
+          <div class="slide-item">
+            <img src="images/dom/дом из бруса3.jpg" alt="Дом из бруса" />
+          </div>
+          <div class="slide-item">
+            <img src="images/dom/дом из бруса4.jpg" alt="Дом из бруса" />
+          </div>
+        </div>
+        <div class="slide-nav">
+          <button class="nav-arrow" onclick="moveSlide('s3', -1)">
+            &#10094;
+          </button>
+          <button class="nav-arrow" onclick="moveSlide('s3', 1)">
+            &#10095;
+          </button>
+        </div>
+        <div class="dots-group"></div>
+      </div>
+    </div>
+
+    <div style="max-width: 1000px; margin: 0 auto; padding: 0 20px 40px">
+      <h2
+        style="
+          font-weight: 200;
+          font-size: 32px;
+          color: var(--accent);
+          margin-bottom: 20px;
+        "
+      >
+        Массивное дерево — вечная ценность
+      </h2>
+      <p
+        style="
+          color: var(--text-dim);
+          font-size: 17px;
+          line-height: 1.9;
+          margin-bottom: 20px;
+        "
+      >
+        Дома из бруса — это выбор тех, кто ценит природную красоту,
+        экологичность и надёжность. Массивное дерево создаёт уникальную
+        атмосферу уюта и защищённости. В таком доме легко дышится, а зимой тепло
+        сохраняется естественным образом.
+      </p>
+      <p
+        style="
+          color: var(--text-dim);
+          font-size: 17px;
+          line-height: 1.9;
+          margin-bottom: 20px;
+        "
+      >
+        Мы строим из бруса камерной сушки, что гарантирует минимальную усадку и
+        долговечность конструкции. Возможны любые архитектурные решения — от
+        традиционных русских усадеб до современных минималистичных форм.
+      </p>
+
+      <div
+        style="
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+          gap: 20px;
+          margin: 40px 0;
+        "
+      >
+        <div
+          style="
+            background: rgba(21, 17, 14, 0.6);
+            border-radius: 16px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid rgba(212, 163, 115, 0.15);
+          "
+        >
+          <div style="font-size: 28px; color: var(--accent); font-weight: 700">
+            от 80 лет
+          </div>
+          <div style="font-size: 14px; color: var(--text-dim)">
+            Срок службы без ремонта
+          </div>
+        </div>
+        <div
+          style="
+            background: rgba(21, 17, 14, 0.6);
+            border-radius: 16px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid rgba(212, 163, 115, 0.15);
+          "
+        >
+          <div style="font-size: 28px; color: var(--accent); font-weight: 700">
+            100%
+          </div>
+          <div style="font-size: 14px; color: var(--text-dim)">
+            Экологически чистый материал
+          </div>
+        </div>
+        <div
+          style="
+            background: rgba(21, 17, 14, 0.6);
+            border-radius: 16px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid rgba(212, 163, 115, 0.15);
+          "
+        >
+          <div style="font-size: 28px; color: var(--accent); font-weight: 700">
+            любая
+          </div>
+          <div style="font-size: 14px; color: var(--text-dim)">
+            Архитектурная форма
+          </div>
+        </div>
+      </div>
+
+      <h3
+        style="
+          font-weight: 300;
+          font-size: 24px;
+          color: var(--accent);
+          margin: 40px 0 20px;
+        "
+      >
+        Проекты домов из бруса
+      </h3>
+      <p
+        style="
+          color: var(--text-dim);
+          font-size: 17px;
+          line-height: 1.9;
+          margin-bottom: 20px;
+        "
+      >
+        У нас есть как классические проекты усадеб, так и современные дома с
+        панорамным остеклением. Мы можем построить дом по вашему индивидуальному
+        проекту или адаптировать готовый под ваши пожелания.
+      </p>
+    </div>
+
+    <div class="category-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Проект</th>
+            <th>Размеры</th>
+            <th>Площадь</th>
+            <th>Стоимость (руб.)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Дом «Уют»</td>
+            <td>6×8 м</td>
+            <td>48 м²</td>
+            <td>2 100 000</td>
+          </tr>
+          <tr>
+            <td>Дом «Семейный»</td>
+            <td>8×10 м</td>
+            <td>80 м²</td>
+            <td>2 950 000</td>
+          </tr>
+          <tr>
+            <td>Дом «Премиум»</td>
+            <td>10×12 м</td>
+            <td>120 м²</td>
+            <td>4 200 000</td>
+          </tr>
+          <tr>
+            <td>Дом «Эксклюзив»</td>
+            <td>индивидуально</td>
+            <td>от 100 м²</td>
+            <td>по запросу</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="back-home">
+      <a href="index.html">← На главную</a>
+    </div>
+
+    <footer>
+      <a href="index.html" class="footer-logo">TIMBERPRO</a>
+      <nav class="footer-links">
+        <a href="banya.html">Бани</a>
+        <a href="karkas.html">Каркасные дома</a>
+        <a href="dom.html">Дома из бруса</a>
+        <a href="besedka.html">Беседки</a>
+      </nav>
+      <div class="footer-email">
+        <a href="mailto:111@mail.ru">111@mail.ru</a>
+      </div>
+      <div class="legal-links">
+        <a href="privacy.html">Политика конфиденциальности</a>
+        <a href="terms.html">Условия пользования</a>
+      </div>
+      <div class="copyright" id="copyrightYear"></div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

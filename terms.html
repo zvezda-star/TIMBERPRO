@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <title>TIMBER | Условия пользования</title>
+    <style>
+      :root {
+        --bg: #0d0a08;
+        --accent: #d4a373;
+        --accent-glow: rgba(212, 163, 115, 0.4);
+        --text: #f4f1ea;
+        --text-dim: rgba(244, 241, 234, 0.4);
+        --ease: cubic-bezier(0.19, 1, 0.22, 1);
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: var(--bg);
+        color: var(--text);
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+        line-height: 1.6;
+      }
+
+      @keyframes float {
+        0% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-8px);
+        }
+        100% {
+          transform: translateY(0px);
+        }
+      }
+
+      @keyframes slideInDown {
+        from {
+          transform: translateY(-100%);
+          opacity: 0;
+        }
+        to {
+          transform: translateY(0);
+          opacity: 1;
+        }
+      }
+
+      header {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        z-index: 1000;
+        padding: 25px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transition: all 0.5s var(--ease);
+        background: rgba(13, 10, 8, 0.95);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .logo {
+        font-size: 22px;
+        font-weight: 900;
+        color: var(--accent);
+        text-decoration: none;
+        letter-spacing: -0.5px;
+        transition: 0.3s;
+        animation: float 3s ease-in-out infinite;
+      }
+      .logo:hover {
+        text-shadow: 0 0 15px var(--accent);
+      }
+      .logo span {
+        color: #fff;
+      }
+
+      .desktop-nav {
+        display: flex;
+        align-items: center;
+      }
+      .desktop-nav a {
+        color: var(--text);
+        text-decoration: none;
+        margin-left: 35px;
+        font-size: 13px;
+        font-weight: 400;
+        letter-spacing: 1px;
+        transition: 0.3s;
+        text-transform: uppercase;
+      }
+      .desktop-nav a:hover {
+        color: var(--accent);
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 140px 30px 100px;
+      }
+
+      .page-title {
+        font-size: 48px;
+        font-weight: 300;
+        margin-bottom: 20px;
+        color: var(--accent);
+      }
+
+      .page-title::after {
+        content: "";
+        display: block;
+        width: 70px;
+        height: 2px;
+        background: var(--accent);
+        margin-top: 15px;
+      }
+
+      .last-updated {
+        color: var(--text-dim);
+        font-size: 14px;
+        margin-bottom: 50px;
+      }
+
+      .content-block {
+        margin-bottom: 40px;
+      }
+
+      .content-block h2 {
+        font-size: 24px;
+        font-weight: 500;
+        margin-bottom: 20px;
+        color: var(--accent);
+      }
+
+      .content-block p {
+        color: var(--text-dim);
+        margin-bottom: 15px;
+      }
+
+      .content-block ul {
+        margin: 15px 0 15px 25px;
+        color: var(--text-dim);
+      }
+
+      .content-block li {
+        margin-bottom: 8px;
+      }
+
+      footer {
+        background: #080605;
+        padding: 50px 20px 35px;
+        border-top: 1px solid rgba(255, 255, 255, 0.03);
+        text-align: center;
+      }
+
+      .footer-logo {
+        font-size: 20px;
+        font-weight: 900;
+        color: var(--accent);
+        text-decoration: none;
+        display: inline-block;
+        margin-bottom: 25px;
+      }
+
+      .footer-links {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        flex-wrap: wrap;
+        margin-bottom: 30px;
+      }
+
+      .footer-links a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 12px;
+        transition: 0.3s;
+      }
+
+      .footer-links a:hover {
+        color: var(--accent);
+      }
+
+      .copyright {
+        font-size: 9px;
+        color: rgba(255, 255, 255, 0.1);
+        letter-spacing: 2px;
+      }
+
+      .back-link {
+        display: inline-block;
+        margin-top: 40px;
+        color: var(--accent);
+        text-decoration: none;
+        font-size: 13px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        transition: 0.3s;
+      }
+
+      .back-link:hover {
+        color: #fff;
+        padding-left: 10px;
+      }
+
+      @media (max-width: 768px) {
+        header {
+          padding: 18px 20px;
+        }
+        .container {
+          padding: 120px 20px 60px;
+        }
+        .page-title {
+          font-size: 32px;
+        }
+        .content-block h2 {
+          font-size: 20px;
+        }
+        .desktop-nav a {
+          margin-left: 20px;
+          font-size: 11px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo">TIMBER<span>PRO</span></a>
+      <nav class="desktop-nav">
+        <a href="index.html">Главная</a>
+        <a href="index.html#catalog">Проекты</a>
+      </nav>
+    </header>
+
+    <div class="container">
+      <h1 class="page-title">Условия пользования</h1>
+      <div class="last-updated">Последнее обновление: 4 июня 2025 г.</div>
+
+      <div class="content-block">
+        <h2>1. Общие положения</h2>
+        <p>
+          Настоящие Условия пользования (далее — «Условия») регулируют отношения
+          между компанией TIMBERPRO (далее — «Компания», «мы», «нас») и
+          пользователем сайта timberpro.ru (далее — «Сайт», «Пользователь»).
+        </p>
+        <p>
+          Используя наш Сайт, вы соглашаетесь с данными Условиями. Если вы не
+          согласны, пожалуйста, прекратите использование Сайта.
+        </p>
+      </div>
+
+      <div class="content-block">
+        <h2>2. Информация на Сайте</h2>
+        <p>
+          Вся информация, представленная на Сайте, включая фотографии проектов,
+          цены и описания, носит ознакомительный характер. Финальная стоимость
+          строительства рассчитывается индивидуально на основе проекта,
+          материалов и объёма работ.
+        </p>
+        <p>
+          Мы оставляем за собой право вносить изменения в цены, комплектацию и
+          характеристики объектов без предварительного уведомления.
+        </p>
+      </div>
+
+      <div class="content-block">
+        <h2>3. Использование материалов</h2>
+        <p>
+          Все материалы Сайта (тексты, изображения, дизайн, логотипы) являются
+          интеллектуальной собственностью Компании. Копирование, распространение
+          или использование материалов в коммерческих целях без письменного
+          разрешения запрещено.
+        </p>
+      </div>
+
+      <div class="content-block">
+        <h2>4. Оформление заказа</h2>
+        <p>
+          Для получения точной стоимости и заключения договора необходимо
+          связаться с нашим менеджером. Предварительный расчёт на Сайте является
+          приблизительным и не может считаться публичной офертой.
+        </p>
+      </div>
+
+      <div class="content-block">
+        <h2>5. Ответственность</h2>
+        <p>Компания не несёт ответственности за:</p>
+        <ul>
+          <li>технические сбои в работе Сайта;</li>
+          <li>
+            действия третьих лиц, направленные на взлом или нарушение работы
+            Сайта;
+          </li>
+          <li>
+            любые косвенные убытки, возникшие в связи с использованием Сайта.
+          </li>
+        </ul>
+      </div>
+
+      <div class="content-block">
+        <h2>6. Изменение условий</h2>
+        <p>
+          Мы оставляем за собой право изменять настоящие Условия в любое время.
+          Актуальная версия всегда доступна по этому адресу. Продолжение
+          использования Сайта означает принятие новых условий.
+        </p>
+      </div>
+
+      <div class="content-block">
+        <h2>7. Контакты</h2>
+        <p>
+          По всем вопросам вы можете связаться с нами: info@timberpro.ru или по
+          телефону +7 (495) 000-00-00.
+        </p>
+      </div>
+
+      <a href="index.html" class="back-link">← На главную</a>
+    </div>
+
+    <footer>
+      <a href="index.html" class="footer-logo">TIMBERPRO</a>
+      <div class="footer-links">
+        <a href="index.html">Главная</a>
+        <a href="privacy.html">Политика конфиденциальности</a>
+        <a href="terms.html">Условия пользования</a>
+      </div>
+      <div class="copyright" id="copyrightYear"></div>
+    </footer>
+
+    <script>
+      document.getElementById("copyrightYear").innerHTML =
+        `© ${new Date().getFullYear()} Все права защищены / TIMBER PRO`;
+    </script>
+  </body>
+</html>
